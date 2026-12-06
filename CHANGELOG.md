@@ -1,3 +1,16 @@
+## 0.9.93 (2026-12-06) - ending credits, replay and menu fixes
+
+- Translated ending-credit roles and company captions, with reviewed character names and native staff names retained where readings remain unverified. Movie timing, end cards and each edition's own audio are preserved.
+- Fixed EX Hard replay-description colour corruption without changing mode rules or unlock conditions.
+- Standardized Gagan and Teral in Mesa, Dalton and related encyclopedia entries, live names/captions and the ending cast.
+- Translated the I-Field banner and both sizes of the Disabled battle effect.
+- Corrected Talia's reaction to “blocked the Tannhauser!?” in both matching branches.
+- Fixed Full Upgrade Bonus label/notice clipping and related range/background labels.
+- Standardized Rena Rune / Rena across pilot names, dialogue, encyclopedia entries and battle captions; removed Otoha/Toma pronunciation brackets and fitted their complete descriptions.
+- Shortened the generic pilot label to Auto Circuit.
+- Restored Roger's choice heading and each option to separate rows, preserving both outcomes and branch controls.
+- Retained the earlier HELP, Parts/Spirit text, native Best scene sounds, Bry/Hidlar, Brockary and official Gundam naming fixes.
+
 ## 0.9.92 (2026-11-24) - scene sounds, text fit and naming fixes
 
 - **Best edition scene sounds.** Corrected 46 stale Original-edition sound IDs across two scenario records, including the reported drinking and confrontation scenes. The corrected commands now match Japanese Best. All 1,182 scene sound commands across all 205 scenarios were checked; adapter validation now rejects this mismatch. The Original edition's sound commands are unchanged.

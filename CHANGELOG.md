@@ -1,3 +1,9 @@
+## 0.9.94 (2026-12-09) - Library retranslation and names
+
+- Revised character, robot, and glossary descriptions against the original Japanese entries.
+- Aligned Library names and references across entries, using checked Gundam Wiki spellings in the Library, glossary, and scenario dialogue. Sara Tyrell remains the project spelling.
+- Fixed mistaken first-person narration, including Kouji Kabuto's biography. The final narration pass corrected 314 description fields in 191 entries and updated ten linked glossary fields.
+
 ## 0.9.93 (2026-12-06) - ending credits, replay and menu fixes
 
 - Translated ending-credit roles and company captions, with reviewed character names and native staff names retained where readings remain unverified. Movie timing, end cards and each edition's own audio are preserved.

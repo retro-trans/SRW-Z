@@ -23,7 +23,7 @@ The Best edition remains experimental. Fresh in-game checks are pending.
 
 ### Apply
 
-In Retro-Trán Automatic, select your disc image and choose **Latest**. For manual patching, use the matching xdelta with source verification enabled.
+In Retro-trans Automatic, select your disc image and choose **Latest**. For manual patching, use the matching xdelta with source verification enabled.
 
 | Your disc image | Patch |
 | --- | --- |

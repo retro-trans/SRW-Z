@@ -1,3 +1,9 @@
+## 0.9.95 (2026-12-21) - Scenario Chart crash fix
+
+- Repaired the Scenario Chart crash in both editions by restoring three missing archive records. The chart artwork and other required data are back, including the corrected English recap names.
+- Updated the name-correction writers to preserve all archive records when editing the recap text.
+- Includes the v0.9.94 Library retranslation, name consistency and narration corrections.
+
 ## 0.9.94 (2026-12-09) - Library retranslation and names
 
 - Revised character, robot, and glossary descriptions against the original Japanese entries.

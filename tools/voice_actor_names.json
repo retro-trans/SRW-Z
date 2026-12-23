@@ -1,0 +1,920 @@
+{
+  "actors": {
+    "\u77f3\u4e38\u535a\u4e5f": "Hiroya Ishimaru",
+    "\u677e\u5cf6\u307f\u306e\u308a": "Minori Matsushima",
+    "\uff0d\uff0d\uff0d": "---",
+    "\u91ce\u7530\u572d\u4e00": "Keiichi Noda",
+    "\u4e2d\u8c37\u3086\u307f": "Yumi Nakatani",
+    "\u5927\u7af9\u5b8f": "Hiroshi Otake",
+    "\u7dd2\u65b9\u8ce2\u4e00": "Kenichi Ogata",
+    "\u52a0\u85e4\u6cbb": "Osamu Kato",
+    "\u5c71\u5bfa\u5b8f\u4e00": "Koichi Yamadera",
+    "\u5ddd\u5cf6\u5343\u4ee3\u5b50": "Chiyoko Kawashima",
+    "\u5409\u7530\u7f8e\u4fdd": "Miho Yoshida",
+    "\u516b\u5948\u898b\u4e57\u5150": "Joji Yanami",
+    "\u5bcc\u7530\u8015\u751f": "Kosei Tomita",
+    "\u9db4\u3072\u308d\u307f": "Hiromi Tsuru",
+    "\u795e\u8c37\u660e": "Akira Kamiya",
+    "\u30ad\u30fc\u30c8\u30f3\u5c71\u7530": "Keaton Yamada",
+    "\u77e2\u7530\u8015\u53f8": "Kouji Yada",
+    "\u95a2\u667a\u4e00": "Tomokazu Seki",
+    "\u5b89\u539f\u7fa9\u4eba": "Yoshito Yasuhara",
+    "\u7384\u7530\u54f2\u7ae0": "Tesshou Genda",
+    "\u98ef\u585a\u662d\u4e09": "Shozo Iizuka",
+    "\u85e4\u539f\u5553\u6cbb": "Keiji Fujiwara",
+    "\u5c4b\u826f\u6709\u4f5c": "Yusaku Yara",
+    "\u901f\u6c34\u5968": "Sho Hayami",
+    "\u6edd\u6ca2\u4e45\u7f8e\u5b50": "Kumiko Takizawa",
+    "\u4f50\u4e45\u9593\u7d05\u7f8e": "Kumi Sakuma",
+    "\u6df1\u96ea\u3055\u306a\u3048": "Sanae Miyuki",
+    "\u82b1\u54b2\u304d\u3088\u307f": "Kiyomi Hanasaki",
+    "\u5742\u672c\u5343\u590f": "Chika Sakamoto",
+    "\u9280\u6cb3\u4e07\u4e08": "Banjou Ginga",
+    "\u52dd\u751f\u771f\u6c99\u5b50": "Masako Katsuki",
+    "\u5800\u5185\u8ce2\u96c4": "Kenyu Horiuchi",
+    "\u77f3\u68ee\u9054\u5e78": "Takko Ishimori",
+    "\u6797\u4e00\u592b": "Kazuo Hayashi",
+    "\u5c71\u5d0e\u305f\u304f\u307f": "Takumi Yamazaki",
+    "\u7530\u4e2d\u79c0\u5e78": "Hideyuki Tanaka",
+    "\u4e95\u4e0a\u548c\u5f66": "Kazuhiko Inoue",
+    "\u6c38\u7530\u4eae\u5b50": "Ryoko Nagata",
+    "\u67f4\u7530\u79c0\u52dd": "Hidekatsu Shibata",
+    "\u53e4\u5ddd\u767b\u5fd7\u592b": "Toshio Furukawa",
+    "\u677e\u5c3e\u4f73\u5b50": "Yoshiko Matsuo",
+    "\u6c38\u4e95\u4e00\u90ce": "Ichiro Nagai",
+    "\u5ca1\u90e8\u653f\u660e": "Masaaki Okabe",
+    "\u91ce\u5cf6\u662d\u751f": "Akio Nojima",
+    "\u5cf6\u7530\u5f70": "Akira Shimada",
+    "\u6e21\u90e8\u731b": "Takeshi Watabe",
+    "\u9234\u7f6e\u6d0b\u5b5d": "Hirotaka Suzuoki",
+    "\u5927\u6edd\u9032\u77e2": "Shinya Otaki",
+    "\u6a2a\u5c3e\u307e\u308a": "Mari Yokoo",
+    "\u62e1\u68ee\u4fe1\u543e": "Shingo Hiromori",
+    "\u5cf6\u6d25\u51b4\u5b50": "Saeko Shimazu",
+    "\u5c71\u4e0b\u5553\u4ecb": "Keisuke Yamashita",
+    "\uff34\uff21\uff32\uff21\uff2b\uff2f": "TARAKO",
+    "\u9593\u5d8b\u91cc\u7f8e": "Satomi Majima",
+    "\u5ddd\u6f84\u7dbe\u5b50": "Ayako Kawasumi",
+    "\u4e8c\u53c8\u4e00\u6210": "Issei Futamata",
+    "\u897f\u6751\u77e5\u9053": "Tomomichi Nishimura",
+    "\u5c0f\u5bae\u548c\u679d": "Kazue Komiya",
+    "\u98db\u7530\u5c55\u7537": "Nobuo Tobita",
+    "\u6c60\u7530\u79c0\u4e00": "Shuichi Ikeda",
+    "\u53e4\u8c37\u5fb9": "Tohru Furuya",
+    "\u67f4\u672c\u6d69\u884c": "Hiroyuki Shibamoto",
+    "\u5869\u5c4b\u6d69\u4e09": "Kozo Shioya",
+    "\u5ca1\u672c\u9ebb\u5f25": "Maya Okamoto",
+    "\u5927\u5ddd\u900f": "Toru Okawa",
+    "\u65b0\u4e95\u91cc\u7f8e": "Satomi Arai",
+    "\u6d6a\u5ddd\u5927\u8f14": "Daisuke Namikawa",
+    "\u6238\u8c37\u516c\u6b21": "Koji Totani",
+    "\u6d45\u91ce\u307e\u3086\u307f": "Mayumi Asano",
+    "\u4e2d\u6751\u79c0\u5229": "Hidetoshi Nakamura",
+    "\u897f\u524d\u5fe0\u4e45": "Tadahisa Saizen",
+    "\u6d45\u5ddd\u60a0": "Yu Asakawa",
+    "\u3086\u304b\u306a": "Yukana",
+    "\u6797\u771f\u91cc\u82b1": "Marika Hayashi",
+    "\u5927\u585a\u82b3\u5fe0": "Hochu Otsuka",
+    "\u83ca\u6c60\u6b63\u7f8e": "Masami Kikuchi",
+    "\u5cf6\u6751\u9999\u7e54": "Kaori Shimamura",
+    "\u5cf6\u7530\u654f": "Bin Shimada",
+    "\u90f7\u91cc\u5927\u8f14": "Daisuke Gori",
+    "\u4eca\u6751\u76f4\u6a39": "Naoki Imamura",
+    "\u5c0f\u6749\u5341\u90ce\u592a": "Jurota Kosugi",
+    "\u698a\u539f\u826f\u5b50": "Yoshiko Sakakibara",
+    "\u6734\u7432\u7f8e": "Romi Park",
+    "\u9ad8\u6a4b\u7406\u6075\u5b50": "Rieko Takahashi",
+    "\u9ad8\u585a\u6b63\u4e5f": "Masaya Takatsuka",
+    "\u6751\u7530\u79cb\u4e43": "Akino Murata",
+    "\u9b3c\u982d\u5178\u5b50": "Noriko Kito",
+    "\u5ddd\u6d25\u6cf0\u5f66": "Yasuhiko Kawazu",
+    "\u4f50\u85e4\u305b\u3064\u3058": "Setsuji Sato",
+    "\u7a32\u7530\u5fb9": "Tetsu Inada",
+    "\u5c0f\u5c71\u525b\u5fd7": "Tsuyoshi Koyama",
+    "\u4e2d\u897f\u88d5\u7f8e\u5b50": "Yumiko Nakanishi",
+    "\u5b50\u5b89\u6b66\u4eba": "Takehito Koyasu",
+    "\u30a6\u30ac\u30f3\u30c0\u30fb\u30c8\u30e9": "Uganda Tora",
+    "\u590f\u6a39\u30ea\u30aa": "Rio Natsuki",
+    "\u9ad8\u6728\u6e09": "Wataru Takagi",
+    "\u304b\u306a\u3044\u307f\u304b": "Mika Kanai",
+    "\u304b\u304b\u305a\u3086\u307f": "Yumi Kakazu",
+    "\u4e09\u77f3\u7434\u4e43": "Kotono Mitsuishi",
+    "\u4e2d\u6751\u5927\u6a39": "Daiki Nakamura",
+    "\u4e2d\u4e95\u548c\u54c9": "Kazuya Nakai",
+    "\u672c\u591a\u77e5\u6075\u5b50": "Chieko Honda",
+    "\u9577\u6ca2\u7f8e\u6a39": "Miki Nagasawa",
+    "\u68ee\u5ddd\u667a\u4e4b": "Toshiyuki Morikawa",
+    "\u4f50\u3005\u6728\u671b": "Nozomu Sasaki",
+    "\u7af9\u6751\u62d3": "Hiroshi Takemura",
+    "\u6c34\u8c37\u512a\u5b50": "Yuko Mizutani",
+    "\u9234\u6751\u5065\u4e00": "Kenichi Suzumura",
+    "\u95a2\u4fca\u5f66": "Toshihiko Seki",
+    "\u5742\u672c\u771f\u7dbe": "Maaya Sakamoto",
+    "\u5c0f\u5c71\u8309\u7f8e": "Mami Koyama",
+    "\u9ad8\u6a4b\u5e83\u6a39": "Hiroki Takahashi",
+    "\u6298\u7b20\u5bcc\u7f8e\u5b50": "Fumiko Orikasa",
+    "\u77f3\u7530\u5f70": "Akira Ishida",
+    "\u4fdd\u5fd7\u7dcf\u4e00\u6717": "Soichiro Hoshi",
+    "\u5343\u8449\u4e00\u4f38": "Isshin Chiba",
+    "\u9ce5\u6d77\u52dd\u7f8e": "Katsumi Toriumi",
+    "\u8c4a\u53e3\u3081\u3050\u307f": "Megumi Toyoguchi",
+    "\u7530\u4e2d\u7406\u6075": "Rie Tanaka",
+    "\u7f6e\u9b8e\u9f8d\u592a\u90ce": "Ryoutarou Okiayu",
+    "\u5800\u79c0\u884c": "Hideyuki Hori",
+    "\u8acf\u8a2a\u90e8\u9806\u4e00": "Junichi Suwabe",
+    "\u68ee\u7530\u6210\u4e00": "Masakazu Morita",
+    "\u6851\u5cf6\u6cd5\u5b50": "Houko Kuwashima",
+    "\u4e2d\u591a\u548c\u5b8f": "Kazuhiro Nakata",
+    "\u91ce\u5cf6\u88d5\u53f2": "Hirofumi Nojima",
+    "\u304b\u308f\u306e\u3092\u3068\u3084": "Otoya Kawano",
+    "\u5c0f\u6797\u611b": "Ai Kobayashi",
+    "\u5927\u7af9\u5468\u4f5c": "Shusaku Otake",
+    "\u8349\u91ce\u5fb9": "Toru Kusano",
+    "\u6c5f\u5ddd\u592e\u751f": "Hisao Egawa",
+    "\u5317\u6ca2\u6d0b": "Yo Kitazawa",
+    "\u7530\u6751\u771f\u7d00": "Maki Tamura",
+    "\u4e2d\u6751\u305f\u304b\u3057": "Takashi Nakamura",
+    "\u4f50\u3005\u6728\u8aa0\u4e8c": "Seiji Sasaki",
+    "\u6c34\u57ce\u30ec\u30ca": "Rena Mizushiro",
+    "\u5bae\u672c\u5145": "Mitsuru Miyamoto",
+    "\u77e2\u5cf6\u6676\u5b50": "Akiko Yajima",
+    "\u5712\u90e8\u5553\u4e00": "Keiichi Sonobe",
+    "\u5343\u7530\u5149\u7537": "Mitsuo Senda",
+    "\u5800\u52dd\u4e4b\u7950": "Katsunosuke Hori",
+    "\u77f3\u585a\u904b\u6607": "Unshou Ishizuka",
+    "\u798f\u5c71\u6f64": "Jun Fukuyama",
+    "\u6c60\u6fa4\u6625\u83dc": "Haruna Ikezawa",
+    "\u4e2d\u539f\u9ebb\u8863": "Mai Nakahara",
+    "\u7dd1\u5ddd\u5149": "Hikaru Midorikawa",
+    "\u5343\u8449\u7d17\u5b50": "Saeko Chiba",
+    "\u5bfa\u5cf6\u62d3\u7be4": "Takuma Terashima",
+    "\u6749\u7530\u667a\u548c": "Tomokazu Sugita",
+    "\u5c0f\u6797\u6c99\u82d7": "Sanae Kobayashi",
+    "\u5c0f\u91ce\u5742\u660c\u4e5f": "Masaya Onosaka",
+    "\u962a\u53e3\u5927\u52a9": "Daisuke Sakaguchi",
+    "\u65e5\u7b20\u5c71\u4e9c\u7f8e": "Tsugumi Higasayama",
+    "\u4f50\u85e4\u3072\u308d\u7f8e": "Hiromi Sato",
+    "\u98a8\u9593\u52c7\u5200": "Yuto Kazama",
+    "\u5175\u85e4\u307e\u3053": "Mako Hyodo",
+    "\u77e2\u5c3e\u4e00\u6a39": "Kazuki Yao",
+    "\u5ddd\u4e0a\u3068\u3082\u5b50": "Tomoko Kawakami",
+    "\u5bfa\u5cf6\u62d3\u7be4\u30fb\u77f3\u585a\u904b\u6607": "Takuma Terashima / Unsho Ishizuka",
+    "\u4e09\u74f6\u7531\u5e03\u5b50": "Yuko Sanpei",
+    "\u540d\u585a\u4f73\u7e54": "Kaori Nazuka",
+    "\u4e2d\u6751\u5f70\u7537": "Akio Nakamura",
+    "\u677e\u672c\u4fdd\u5178": "Yasunori Matsumoto",
+    "\u6839\u8c37\u7f8e\u667a\u5b50": "Michiko Neya",
+    "\u5c71\u53e3\u592a\u90ce": "Taro Yamaguchi",
+    "\u5927\u6728\u6c11\u592b": "Tamio Ohki",
+    "\u5bae\u91ce\u771f\u5b88": "Mamoru Miyano",
+    "\u6c34\u6ca2\u53f2\u7d75": "Fumie Mizusawa",
+    "\u5c0f\u6751\u54f2\u751f": "Tetsuo Komura",
+    "\u5c71\u5d0e\u6a39\u7bc4": "Shigenori Yamazaki",
+    "\u8fbb\u8c37\u8015\u53f2": "Koji Tsujitani",
+    "\u5c0f\u6e05\u6c34\u4e9c\u7f8e": "Ami Koshimizu",
+    "\u4e45\u5ddd\u7dbe": "Aya Hisakawa",
+    "\u9ad8\u53e3\u5e78\u5b50": "Yukiko Takaguchi",
+    "\u77f3\u5ddd\u3072\u308d\u3042\u304d": "Hiroaki Ishikawa",
+    "\u8fd1\u85e4\u9686": "Takashi Kondo",
+    "\u5ddd\u539f\u6176\u4e45": "Yoshihisa Kawahara",
+    "\u76f8\u6ca2\u821e": "Mai Aizawa",
+    "\u5bcc\u6ca2\u7f8e\u667a\u6075": "Michie Tomizawa",
+    "\u5e73\u5ddd\u5927\u8f14": "Daisuke Hirakawa",
+    "\u677e\u672c\u5409\u6717": "Yoshiro Matsumoto",
+    "\u6589\u85e4\u68a8\u7d75": "Rie Saito"
+  },
+  "additional_cast": {
+    "\u6c38\u91ce\u5584\u4e00": "Yoshikazu Nagano",
+    "\u6a9c\u5c71\u4fee\u4e4b": "Nobuyuki Hiyama",
+    "\u5712\u90e8\u597d\u5fb3": "Yoshinori Sonobe",
+    "\u5ba4\u5712\u4e08\u88d5": "Takehiro Murozono",
+    "\u7a32\u7530\u5fb9": "Tetsu Inada",
+    "\u3046\u3059\u3044\u305f\u304b\u3084\u3059": "Takayasu Usui",
+    "\u76f8\u6ca2\u6b63\u8f1d": "Masaki Aizawa",
+    "\u5c0f\u67f3\u57fa": "Motoi Koyanagi",
+    "\u4e0a\u5225\u5e9c\u4ec1\u8cc7": "Hitoshi Bifu",
+    "\u6c60\u7530\u77e5\u8061": "Tomoaki Ikeda",
+    "\u9234\u6728\u7422\u78e8": "Takuma Suzuki",
+    "\u9d8f\u5185\u4e00\u4e5f": "Kazuya Kaichi",
+    "\u677e\u4e95\u4e00\u61b2": "Kazunori Matsui",
+    "\u798f\u7530\u8ce2\u4e8c": "Kenji Fukuda",
+    "\u5742\u53e3\u8ce2\u4e00": "Kenichi Sakaguchi",
+    "\u5c0f\u91ce\u5065\u4e00": "Kenichi Ono",
+    "\u9752\u7fbd\u525b": "Go Aoba",
+    "\u6d45\u91ce\u61b2\u5f18": "Norihiro Asano",
+    "\u4f50\u85e4\u5065\u8f14": "Kensuke Sato",
+    "\u5ddd\u6d25\u6cf0\u5f66": "Yasuhiko Kawazu",
+    "\u4f50\u85e4\u305b\u3064\u3058": "Setsuji Sato",
+    "\u5f8c\u85e4\u53f2\u5f66": "Fumihiko Goto",
+    "\u5e79\u672c\u96c4\u4e4b": "Yuji Mikimoto",
+    "\u5cf6\u7530\u654f": "Bin Shimada",
+    "\u4e2d\u6751\u5927\u6a39": "Daiki Nakamura",
+    "\u62e1\u68ee\u4fe1\u543e": "Shingo Hiromori",
+    "\u4e2d\u8c37\u4e00\u535a": "Kazuhiro Nakaya",
+    "\u9577\u5d9d\u9ad8\u58eb": "Takashi Nagasako",
+    "\u6e21\u8fba\u572d\u4e4b\u4ecb": "\u6e21\u8fba\u572d\u4e4b\u4ecb",
+    "\u5ca1\u7530\u8cb4\u4e4b": "Takayuki Okada",
+    "\u5948\u826f\u5fb9": "Toru Nara",
+    "\u6b66\u864e": "Taketora",
+    "\u897f\u5d8b\u967d\u4e00": "Youichi Nishijima",
+    "\u9752\u6728\u5d07": "Takashi Aoki",
+    "\u6749\u7530\u667a\u548c": "Tomokazu Sugita",
+    "\u5c0f\u539f\u96c5\u4e00": "Masakazu Kohara",
+    "\u82b1\u8f2a\u82f1\u53f8": "Eiji Hanawa",
+    "\u5c71\u53e3\u5b5d\u53f2": "Takafumi Yamaguchi",
+    "\u77e2\u90e8\u96c5\u53f2": "Masahito Yabe",
+    "\u6751\u4e0a\u5e83\u4e00": "Koichi Murakami",
+    "\u6a0b\u6e21\u5b8f\u55e3": "Koji Hiwatari",
+    "\u30e4\u30b9\u30d2\u30ed": "Yasuhiro",
+    "\u7530\u4e2d\u7dcf\u4e00\u90ce": "Soichiro Tanaka",
+    "\u4e09\u5b85\u5065\u592a": "Kenta Miyake",
+    "\u9ad8\u968e\u4fca\u55e3": "Toshitsugu Takashina",
+    "\u5bae\u6797\u5eb7": "Yasushi Miyabayashi"
+  },
+  "original_record_corrections": {
+    "407": {
+      "native_actor": "\u677e\u672c\u5409\u6717",
+      "correct_actor": "\u5343\u8449\u4e00\u4f38"
+    },
+    "408": {
+      "native_actor": "\u5343\u8449\u4e00\u4f38",
+      "correct_actor": "\u677e\u672c\u5409\u6717"
+    }
+  },
+  "assignment_source": "https://srw.wiki.cre.jp/wiki/\u30ec\u30fc\u30d9\u30f3\u30fb\u30b2\u30cd\u30e9\u30fc\u30eb",
+  "source_links": {
+    "\u3046\u3059\u3044\u305f\u304b\u3084\u3059": [
+      "https://www.wikidata.org/wiki/Q5359999"
+    ],
+    "\u304b\u304b\u305a\u3086\u307f": [
+      "https://www.wikidata.org/wiki/Q1373594"
+    ],
+    "\u304b\u306a\u3044\u307f\u304b": [
+      "https://www.wikidata.org/wiki/Q1193042"
+    ],
+    "\u304b\u308f\u306e\u3092\u3068\u3084": [
+      "https://www.wikidata.org/wiki/Q7109026"
+    ],
+    "\u3086\u304b\u306a": [
+      "https://www.wikidata.org/wiki/Q1333036"
+    ],
+    "\u30a6\u30ac\u30f3\u30c0\u30fb\u30c8\u30e9": [
+      "https://behindthevoiceactors.inyxception.com/tv-shows/Turn-A-Gundam/Sweatson-Stero/",
+      "https://www.wikidata.org/wiki/Q11288829"
+    ],
+    "\u30ad\u30fc\u30c8\u30f3\u5c71\u7530": [
+      "https://www.wikidata.org/wiki/Q1089493"
+    ],
+    "\u30e4\u30b9\u30d2\u30ed": [
+      "https://www.wikidata.org/wiki/Q11345032"
+    ],
+    "\u4e09\u5b85\u5065\u592a": [
+      "https://www.wikidata.org/wiki/Q2779622"
+    ],
+    "\u4e09\u74f6\u7531\u5e03\u5b50": [
+      "https://www.wikidata.org/wiki/Q958874"
+    ],
+    "\u4e09\u77f3\u7434\u4e43": [
+      "https://www.wikidata.org/wiki/Q18735"
+    ],
+    "\u4e0a\u5225\u5e9c\u4ec1\u8cc7": [
+      "https://remax-web.jp/talent/bifu-h/",
+      "https://www.wikidata.org/wiki/Q3785963"
+    ],
+    "\u4e2d\u4e95\u548c\u54c9": [
+      "https://www.wikidata.org/wiki/Q540366"
+    ],
+    "\u4e2d\u539f\u9ebb\u8863": [
+      "https://www.wikidata.org/wiki/Q237361"
+    ],
+    "\u4e2d\u591a\u548c\u5b8f": [
+      "https://www.wikidata.org/wiki/Q4115613"
+    ],
+    "\u4e2d\u6751\u305f\u304b\u3057": [
+      "https://www.wikidata.org/wiki/Q17225928"
+    ],
+    "\u4e2d\u6751\u5927\u6a39": [
+      "https://www.wikidata.org/wiki/Q4924188"
+    ],
+    "\u4e2d\u6751\u5f70\u7537": [
+      "https://www.wikidata.org/wiki/Q11365587"
+    ],
+    "\u4e2d\u6751\u79c0\u5229": [
+      "https://www.wikidata.org/wiki/Q11365883"
+    ],
+    "\u4e2d\u897f\u88d5\u7f8e\u5b50": [
+      "https://www.wikidata.org/wiki/Q11367088"
+    ],
+    "\u4e2d\u8c37\u3086\u307f": [
+      "https://www.wikidata.org/wiki/Q4312521"
+    ],
+    "\u4e2d\u8c37\u4e00\u535a": [
+      "https://www.wikidata.org/wiki/Q11367121"
+    ],
+    "\u4e45\u5ddd\u7dbe": [
+      "https://www.wikidata.org/wiki/Q49573"
+    ],
+    "\u4e8c\u53c8\u4e00\u6210": [
+      "https://www.wikidata.org/wiki/Q2463489"
+    ],
+    "\u4e95\u4e0a\u548c\u5f66": [
+      "https://www.wikidata.org/wiki/Q225654"
+    ],
+    "\u4eca\u6751\u76f4\u6a39": [
+      "https://www.wikidata.org/wiki/Q857128"
+    ],
+    "\u4f50\u3005\u6728\u671b": [
+      "https://www.wikidata.org/wiki/Q2590930"
+    ],
+    "\u4f50\u3005\u6728\u8aa0\u4e8c": [
+      "https://www.wikidata.org/wiki/Q4118318"
+    ],
+    "\u4f50\u4e45\u9593\u7d05\u7f8e": [
+      "https://www.wikidata.org/wiki/Q1010591"
+    ],
+    "\u4f50\u85e4\u305b\u3064\u3058": [
+      "https://www.wikidata.org/wiki/Q7456845"
+    ],
+    "\u4f50\u85e4\u3072\u308d\u7f8e": [
+      "https://www.wikidata.org/wiki/Q1040459"
+    ],
+    "\u4f50\u85e4\u5065\u8f14": [
+      "https://www.wikidata.org/wiki/Q11383698"
+    ],
+    "\u4fdd\u5fd7\u7dcf\u4e00\u6717": [
+      "https://www.wikidata.org/wiki/Q556626"
+    ],
+    "\u516b\u5948\u898b\u4e57\u5150": [
+      "https://www.wikidata.org/wiki/Q2568004"
+    ],
+    "\u5175\u85e4\u307e\u3053": [
+      "https://www.wikidata.org/wiki/Q11393691"
+    ],
+    "\u52a0\u85e4\u6cbb": [
+      "https://www.wikidata.org/wiki/Q11399342"
+    ],
+    "\u52dd\u751f\u771f\u6c99\u5b50": [
+      "https://www.wikidata.org/wiki/Q2665343"
+    ],
+    "\u5317\u6ca2\u6d0b": [
+      "https://hanagumishibai.com/wp-content/uploads/2024/02/%E5%8C%97%E6%B2%A2%E6%B4%8B%EF%BC%88%E8%8A%B1%E7%B5%84%E8%8A%9D%E5%B1%85%EF%BC%89%E3%83%97%E3%83%AD%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB.pdf",
+      "https://www.wikidata.org/wiki/Q3547256"
+    ],
+    "\u5343\u7530\u5149\u7537": [
+      "https://www.wikidata.org/wiki/Q268816"
+    ],
+    "\u5343\u8449\u4e00\u4f38": [
+      "https://www.wikidata.org/wiki/Q1317635"
+    ],
+    "\u5343\u8449\u7d17\u5b50": [
+      "https://www.wikidata.org/wiki/Q1333017"
+    ],
+    "\u53e4\u5ddd\u767b\u5fd7\u592b": [
+      "https://www.wikidata.org/wiki/Q517337"
+    ],
+    "\u53e4\u8c37\u5fb9": [
+      "https://www.wikidata.org/wiki/Q917318"
+    ],
+    "\u5409\u7530\u7f8e\u4fdd": [
+      "https://www.wikidata.org/wiki/Q11414058"
+    ],
+    "\u540d\u585a\u4f73\u7e54": [
+      "https://www.wikidata.org/wiki/Q1064240"
+    ],
+    "\u5712\u90e8\u5553\u4e00": [
+      "https://www.wikidata.org/wiki/Q6383634"
+    ],
+    "\u5712\u90e8\u597d\u5fb3": [
+      "https://www.wikidata.org/wiki/Q11422885"
+    ],
+    "\u5742\u53e3\u8ce2\u4e00": [
+      "https://www.wikidata.org/wiki/Q11425086"
+    ],
+    "\u5742\u672c\u5343\u590f": [
+      "https://www.wikidata.org/wiki/Q2421628"
+    ],
+    "\u5742\u672c\u771f\u7dbe": [
+      "https://www.wikidata.org/wiki/Q235216"
+    ],
+    "\u5800\u5185\u8ce2\u96c4": [
+      "https://www.wikidata.org/wiki/Q1202136"
+    ],
+    "\u5800\u52dd\u4e4b\u7950": [
+      "https://www.wikidata.org/wiki/Q4118231"
+    ],
+    "\u5800\u79c0\u884c": [
+      "https://www.wikidata.org/wiki/Q674727"
+    ],
+    "\u5869\u5c4b\u6d69\u4e09": [
+      "https://www.wikidata.org/wiki/Q1059620"
+    ],
+    "\u590f\u6a39\u30ea\u30aa": [
+      "https://www.wikidata.org/wiki/Q1064970"
+    ],
+    "\u5927\u585a\u82b3\u5fe0": [
+      "https://www.wikidata.org/wiki/Q520669"
+    ],
+    "\u5927\u5ddd\u900f": [
+      "https://www.wikidata.org/wiki/Q2663052"
+    ],
+    "\u5927\u6728\u6c11\u592b": [
+      "https://www.wikidata.org/wiki/Q1357188"
+    ],
+    "\u5927\u6edd\u9032\u77e2": [
+      "https://www.wikidata.org/wiki/Q4339333"
+    ],
+    "\u5927\u7af9\u5468\u4f5c": [
+      "https://www.wikidata.org/wiki/Q16264766"
+    ],
+    "\u5927\u7af9\u5b8f": [
+      "https://www.wikidata.org/wiki/Q3136369"
+    ],
+    "\u5948\u826f\u5fb9": [
+      "https://www.wikidata.org/wiki/Q7862714"
+    ],
+    "\u5b50\u5b89\u6b66\u4eba": [
+      "https://www.wikidata.org/wiki/Q464348"
+    ],
+    "\u5b89\u539f\u7fa9\u4eba": [
+      "https://www.wikidata.org/wiki/Q2778060"
+    ],
+    "\u5ba4\u5712\u4e08\u88d5": [
+      "https://www.wikidata.org/wiki/Q5355374"
+    ],
+    "\u5bae\u672c\u5145": [
+      "https://www.wikidata.org/wiki/Q1143478"
+    ],
+    "\u5bae\u6797\u5eb7": [
+      "https://www.wikidata.org/wiki/Q17215688"
+    ],
+    "\u5bae\u91ce\u771f\u5b88": [
+      "https://www.wikidata.org/wiki/Q519821"
+    ],
+    "\u5bcc\u6ca2\u7f8e\u667a\u6075": [
+      "https://www.wikidata.org/wiki/Q1324264"
+    ],
+    "\u5bcc\u7530\u8015\u751f": [
+      "https://www.wikidata.org/wiki/Q1089571"
+    ],
+    "\u5bfa\u5cf6\u62d3\u7be4": [
+      "https://www.wikidata.org/wiki/Q1041912"
+    ],
+    "\u5bfa\u5cf6\u62d3\u7be4\u30fb\u77f3\u585a\u904b\u6607": [
+      "https://srw.wiki.cre.jp/wiki/\u30a2\u30dd\u30ed\u30cb\u30a2\u30b9",
+      "https://www.wikidata.org/wiki/Q1041912",
+      "https://www.wikidata.org/wiki/Q1351041"
+    ],
+    "\u5c0f\u539f\u96c5\u4e00": [
+      "https://www.wikidata.org/wiki/Q11459280"
+    ],
+    "\u5c0f\u5bae\u548c\u679d": [
+      "https://www.wikidata.org/wiki/Q6381410"
+    ],
+    "\u5c0f\u5c71\u525b\u5fd7": [
+      "https://www.wikidata.org/wiki/Q4261875"
+    ],
+    "\u5c0f\u5c71\u8309\u7f8e": [
+      "https://www.wikidata.org/wiki/Q2468115"
+    ],
+    "\u5c0f\u6749\u5341\u90ce\u592a": [
+      "https://www.wikidata.org/wiki/Q1187760"
+    ],
+    "\u5c0f\u6751\u54f2\u751f": [
+      "https://www.wikidata.org/wiki/Q11461000"
+    ],
+    "\u5c0f\u6797\u611b": [
+      "https://www.wikidata.org/wiki/Q4696487"
+    ],
+    "\u5c0f\u6797\u6c99\u82d7": [
+      "https://www.wikidata.org/wiki/Q628591"
+    ],
+    "\u5c0f\u67f3\u57fa": [
+      "https://www.wikidata.org/wiki/Q11461977"
+    ],
+    "\u5c0f\u6e05\u6c34\u4e9c\u7f8e": [
+      "https://www.wikidata.org/wiki/Q236715"
+    ],
+    "\u5c0f\u91ce\u5065\u4e00": [
+      "https://www.wikidata.org/wiki/Q3071984"
+    ],
+    "\u5c0f\u91ce\u5742\u660c\u4e5f": [
+      "https://www.wikidata.org/wiki/Q305342"
+    ],
+    "\u5c4b\u826f\u6709\u4f5c": [
+      "https://www.wikidata.org/wiki/Q3113155"
+    ],
+    "\u5c71\u4e0b\u5553\u4ecb": [
+      "https://www.wikidata.org/wiki/Q11465917"
+    ],
+    "\u5c71\u53e3\u592a\u90ce": [
+      "https://www.wikidata.org/wiki/Q11466747"
+    ],
+    "\u5c71\u53e3\u5b5d\u53f2": [
+      "https://thetv.jp/person/1000064949/",
+      "https://www.wikidata.org/wiki/Q11466751"
+    ],
+    "\u5c71\u5bfa\u5b8f\u4e00": [
+      "https://www.wikidata.org/wiki/Q333194"
+    ],
+    "\u5c71\u5d0e\u305f\u304f\u307f": [
+      "https://www.wikidata.org/wiki/Q2707197"
+    ],
+    "\u5c71\u5d0e\u6a39\u7bc4": [
+      "https://www.wikidata.org/wiki/Q3550738"
+    ],
+    "\u5ca1\u672c\u9ebb\u5f25": [
+      "https://www.wikidata.org/wiki/Q2480993"
+    ],
+    "\u5ca1\u7530\u8cb4\u4e4b": [
+      "https://www.wikidata.org/wiki/Q11473714"
+    ],
+    "\u5ca1\u90e8\u653f\u660e": [
+      "https://www.wikidata.org/wiki/Q11473840"
+    ],
+    "\u5cf6\u6751\u9999\u7e54": [
+      "https://www.wikidata.org/wiki/Q11476411"
+    ],
+    "\u5cf6\u6d25\u51b4\u5b50": [
+      "https://www.wikidata.org/wiki/Q2608996"
+    ],
+    "\u5cf6\u7530\u5f70": [
+      "https://www.wikidata.org/wiki/Q11476913"
+    ],
+    "\u5cf6\u7530\u654f": [
+      "https://www.wikidata.org/wiki/Q1323728"
+    ],
+    "\u5ddd\u4e0a\u3068\u3082\u5b50": [
+      "https://www.wikidata.org/wiki/Q592161"
+    ],
+    "\u5ddd\u539f\u6176\u4e45": [
+      "https://www.wikidata.org/wiki/Q5355608"
+    ],
+    "\u5ddd\u5cf6\u5343\u4ee3\u5b50": [
+      "https://www.wikidata.org/wiki/Q2405512"
+    ],
+    "\u5ddd\u6d25\u6cf0\u5f66": [
+      "https://www.wikidata.org/wiki/Q1048956"
+    ],
+    "\u5ddd\u6f84\u7dbe\u5b50": [
+      "https://www.wikidata.org/wiki/Q49566"
+    ],
+    "\u5e73\u5ddd\u5927\u8f14": [
+      "https://www.wikidata.org/wiki/Q1185267"
+    ],
+    "\u5e79\u672c\u96c4\u4e4b": [
+      "https://www.artsvision.co.jp/talent/14262/",
+      "https://www.wikidata.org/wiki/Q8062723"
+    ],
+    "\u5f8c\u85e4\u53f2\u5f66": [
+      "https://www.wikidata.org/wiki/Q11488430"
+    ],
+    "\u6238\u8c37\u516c\u6b21": [
+      "https://www.wikidata.org/wiki/Q3045663"
+    ],
+    "\u6298\u7b20\u5bcc\u7f8e\u5b50": [
+      "https://www.wikidata.org/wiki/Q49547"
+    ],
+    "\u62e1\u68ee\u4fe1\u543e": [
+      "https://www.wikidata.org/wiki/Q11497857"
+    ],
+    "\u6589\u85e4\u68a8\u7d75": [
+      "https://www.wikidata.org/wiki/Q9034026"
+    ],
+    "\u65b0\u4e95\u91cc\u7f8e": [
+      "https://www.wikidata.org/wiki/Q1343959"
+    ],
+    "\u65e5\u7b20\u5c71\u4e9c\u7f8e": [
+      "https://en.wikipedia.org/wiki/Tsugumi_Higasayama",
+      "https://www.wikidata.org/wiki/Q7850002"
+    ],
+    "\u672c\u591a\u77e5\u6075\u5b50": [
+      "https://www.wikidata.org/wiki/Q1189677"
+    ],
+    "\u6734\u7432\u7f8e": [
+      "https://www.sunrise-world.net/news/news.php?id=18963",
+      "https://www.wikidata.org/wiki/Q233902"
+    ],
+    "\u6749\u7530\u667a\u548c": [
+      "https://www.wikidata.org/wiki/Q579296"
+    ],
+    "\u6751\u4e0a\u5e83\u4e00": [
+      "https://www.mau2.com/voice/cf8509"
+    ],
+    "\u6751\u7530\u79cb\u4e43": [
+      "https://www.wikidata.org/wiki/Q11523493"
+    ],
+    "\u677e\u4e95\u4e00\u61b2": [
+      "https://narrow.jp/talent/20796",
+      "https://www.wikidata.org/wiki/Q57887862"
+    ],
+    "\u677e\u5c3e\u4f73\u5b50": [
+      "https://www.wikidata.org/wiki/Q9215916"
+    ],
+    "\u677e\u5cf6\u307f\u306e\u308a": [
+      "https://www.wikidata.org/wiki/Q2405440"
+    ],
+    "\u677e\u672c\u4fdd\u5178": [
+      "https://www.wikidata.org/wiki/Q1192158"
+    ],
+    "\u677e\u672c\u5409\u6717": [
+      "https://www.wikidata.org/wiki/Q11530829"
+    ],
+    "\u6797\u4e00\u592b": [
+      "https://www.wikidata.org/wiki/Q3548563"
+    ],
+    "\u6797\u771f\u91cc\u82b1": [
+      "https://www.wikidata.org/wiki/Q6763410"
+    ],
+    "\u67f4\u672c\u6d69\u884c": [
+      "https://www.wikidata.org/wiki/Q11534707"
+    ],
+    "\u67f4\u7530\u79c0\u52dd": [
+      "https://www.wikidata.org/wiki/Q2735330"
+    ],
+    "\u6839\u8c37\u7f8e\u667a\u5b50": [
+      "https://www.wikidata.org/wiki/Q1322624"
+    ],
+    "\u6851\u5cf6\u6cd5\u5b50": [
+      "https://www.aoni.co.jp/search/kuwashima-houko.html",
+      "https://www.wikidata.org/wiki/Q239389"
+    ],
+    "\u68ee\u5ddd\u667a\u4e4b": [
+      "https://www.wikidata.org/wiki/Q460361"
+    ],
+    "\u68ee\u7530\u6210\u4e00": [
+      "https://stay-luck.com/talent/morita-masakazu/",
+      "https://www.wikidata.org/wiki/Q361574"
+    ],
+    "\u698a\u539f\u826f\u5b50": [
+      "https://www.wikidata.org/wiki/Q2408347"
+    ],
+    "\u6a0b\u6e21\u5b8f\u55e3": [
+      "https://mausu.net/talent/hiwatari-koji.html",
+      "https://www.wikidata.org/wiki/Q11542183"
+    ],
+    "\u6a2a\u5c3e\u307e\u308a": [
+      "https://www.wikidata.org/wiki/Q11542438"
+    ],
+    "\u6a9c\u5c71\u4fee\u4e4b": [
+      "https://www.wikidata.org/wiki/Q2273472"
+    ],
+    "\u6b66\u864e": [
+      "https://www.wikidata.org/wiki/Q11546541"
+    ],
+    "\u6c34\u57ce\u30ec\u30ca": [
+      "https://www.wikidata.org/wiki/Q11548418"
+    ],
+    "\u6c34\u6ca2\u53f2\u7d75": [
+      "https://www.wikidata.org/wiki/Q866183"
+    ],
+    "\u6c34\u8c37\u512a\u5b50": [
+      "https://www.wikidata.org/wiki/Q271859"
+    ],
+    "\u6c38\u4e95\u4e00\u90ce": [
+      "https://www.wikidata.org/wiki/Q2271226"
+    ],
+    "\u6c38\u7530\u4eae\u5b50": [
+      "https://www.wikidata.org/wiki/Q614781"
+    ],
+    "\u6c38\u91ce\u5584\u4e00": [
+      "https://www.wikidata.org/wiki/Q17229462"
+    ],
+    "\u6c5f\u5ddd\u592e\u751f": [
+      "https://www.wikidata.org/wiki/Q1349299"
+    ],
+    "\u6c60\u6fa4\u6625\u83dc": [
+      "https://www.wikidata.org/wiki/Q1191421"
+    ],
+    "\u6c60\u7530\u77e5\u8061": [
+      "https://www.wikidata.org/wiki/Q11552073"
+    ],
+    "\u6c60\u7530\u79c0\u4e00": [
+      "https://www.wikidata.org/wiki/Q922430"
+    ],
+    "\u6d45\u5ddd\u60a0": [
+      "https://www.wikidata.org/wiki/Q1323156"
+    ],
+    "\u6d45\u91ce\u307e\u3086\u307f": [
+      "https://www.wikidata.org/wiki/Q2995699"
+    ],
+    "\u6d45\u91ce\u61b2\u5f18": [
+      "https://anibase.net/es/people/mE9Q7/Norihiro-Asano"
+    ],
+    "\u6d6a\u5ddd\u5927\u8f14": [
+      "https://www.wikidata.org/wiki/Q1145291"
+    ],
+    "\u6df1\u96ea\u3055\u306a\u3048": [
+      "https://www.wikidata.org/wiki/Q4298569"
+    ],
+    "\u6e21\u90e8\u731b": [
+      "https://www.wikidata.org/wiki/Q3180879"
+    ],
+    "\u6edd\u6ca2\u4e45\u7f8e\u5b50": [
+      "https://www.wikidata.org/wiki/Q6443895"
+    ],
+    "\u7384\u7530\u54f2\u7ae0": [
+      "https://www.wikidata.org/wiki/Q2529130"
+    ],
+    "\u7530\u4e2d\u7406\u6075": [
+      "https://www.wikidata.org/wiki/Q237371"
+    ],
+    "\u7530\u4e2d\u79c0\u5e78": [
+      "https://www.wikidata.org/wiki/Q2440809"
+    ],
+    "\u7530\u4e2d\u7dcf\u4e00\u90ce": [
+      "https://www.wikidata.org/wiki/Q7667590"
+    ],
+    "\u7530\u6751\u771f\u7d00": [
+      "https://www.wikidata.org/wiki/Q11576974"
+    ],
+    "\u76f8\u6ca2\u6b63\u8f1d": [
+      "https://www.wikidata.org/wiki/Q2620402"
+    ],
+    "\u76f8\u6ca2\u821e": [
+      "https://www.wikidata.org/wiki/Q2630749"
+    ],
+    "\u77e2\u5c3e\u4e00\u6a39": [
+      "https://www.wikidata.org/wiki/Q166267"
+    ],
+    "\u77e2\u5cf6\u6676\u5b50": [
+      "https://www.wikidata.org/wiki/Q2735707"
+    ],
+    "\u77e2\u7530\u8015\u53f8": [
+      "https://www.wikidata.org/wiki/Q937306"
+    ],
+    "\u77e2\u90e8\u96c5\u53f2": [
+      "https://www.wikidata.org/wiki/Q11584318"
+    ],
+    "\u77f3\u4e38\u535a\u4e5f": [
+      "https://www.wikidata.org/wiki/Q2565019"
+    ],
+    "\u77f3\u585a\u904b\u6607": [
+      "https://www.wikidata.org/wiki/Q1351041"
+    ],
+    "\u77f3\u5ddd\u3072\u308d\u3042\u304d": [
+      "https://www.wikidata.org/wiki/Q11585632"
+    ],
+    "\u77f3\u68ee\u9054\u5e78": [
+      "https://www.wikidata.org/wiki/Q7678436"
+    ],
+    "\u77f3\u7530\u5f70": [
+      "https://www.wikidata.org/wiki/Q418736"
+    ],
+    "\u795e\u8c37\u660e": [
+      "https://www.wikidata.org/wiki/Q418762"
+    ],
+    "\u798f\u5c71\u6f64": [
+      "https://www.wikidata.org/wiki/Q441288"
+    ],
+    "\u798f\u7530\u8ce2\u4e8c": [
+      "https://www.wikidata.org/wiki/Q11594268"
+    ],
+    "\u7a32\u7530\u5fb9": [
+      "https://www.wikidata.org/wiki/Q1206700"
+    ],
+    "\u7af9\u6751\u62d3": [
+      "https://www.wikidata.org/wiki/Q4450268"
+    ],
+    "\u7dd1\u5ddd\u5149": [
+      "https://www.wikidata.org/wiki/Q255694"
+    ],
+    "\u7dd2\u65b9\u8ce2\u4e00": [
+      "https://www.wikidata.org/wiki/Q2707888"
+    ],
+    "\u7f6e\u9b8e\u9f8d\u592a\u90ce": [
+      "https://www.wikidata.org/wiki/Q1199055"
+    ],
+    "\u82b1\u54b2\u304d\u3088\u307f": [
+      "https://www.wikidata.org/wiki/Q11615156"
+    ],
+    "\u82b1\u8f2a\u82f1\u53f8": [
+      "https://www.wikidata.org/wiki/Q11284088"
+    ],
+    "\u8349\u91ce\u5fb9": [
+      "https://www.wikidata.org/wiki/Q11618242"
+    ],
+    "\u83ca\u6c60\u6b63\u7f8e": [
+      "https://www.wikidata.org/wiki/Q2461989"
+    ],
+    "\u85e4\u539f\u5553\u6cbb": [
+      "https://www.wikidata.org/wiki/Q1371733"
+    ],
+    "\u897f\u524d\u5fe0\u4e45": [
+      "https://www.wikidata.org/wiki/Q7674293"
+    ],
+    "\u897f\u5d8b\u967d\u4e00": [
+      "https://www.wikidata.org/wiki/Q11628027"
+    ],
+    "\u897f\u6751\u77e5\u9053": [
+      "https://www.wikidata.org/wiki/Q1315917"
+    ],
+    "\u8acf\u8a2a\u90e8\u9806\u4e00": [
+      "https://www.wikidata.org/wiki/Q1331947"
+    ],
+    "\u8c4a\u53e3\u3081\u3050\u307f": [
+      "https://www.wikidata.org/wiki/Q864846"
+    ],
+    "\u8fbb\u8c37\u8015\u53f2": [
+      "https://www.wikidata.org/wiki/Q305175"
+    ],
+    "\u8fd1\u85e4\u9686": [
+      "https://www.wikidata.org/wiki/Q1343697"
+    ],
+    "\u901f\u6c34\u5968": [
+      "https://www.wikidata.org/wiki/Q1355841"
+    ],
+    "\u90f7\u91cc\u5927\u8f14": [
+      "https://www.wikidata.org/wiki/Q2280487"
+    ],
+    "\u91ce\u5cf6\u662d\u751f": [
+      "https://www.wikidata.org/wiki/Q4701112"
+    ],
+    "\u91ce\u5cf6\u88d5\u53f2": [
+      "https://www.wikidata.org/wiki/Q3136257"
+    ],
+    "\u91ce\u7530\u572d\u4e00": [
+      "https://www.wikidata.org/wiki/Q4209284"
+    ],
+    "\u9234\u6728\u7422\u78e8": [
+      "https://www.wikidata.org/wiki/Q7678564"
+    ],
+    "\u9234\u6751\u5065\u4e00": [
+      "https://www.wikidata.org/wiki/Q563425"
+    ],
+    "\u9234\u7f6e\u6d0b\u5b5d": [
+      "https://www.wikidata.org/wiki/Q2002565"
+    ],
+    "\u9280\u6cb3\u4e07\u4e08": [
+      "https://www.wikidata.org/wiki/Q1100537"
+    ],
+    "\u9577\u5d9d\u9ad8\u58eb": [
+      "https://www.wikidata.org/wiki/Q3514205"
+    ],
+    "\u9577\u6ca2\u7f8e\u6a39": [
+      "https://www.wikidata.org/wiki/Q842960"
+    ],
+    "\u9593\u5d8b\u91cc\u7f8e": [
+      "https://www.wikidata.org/wiki/Q4116500"
+    ],
+    "\u95a2\u4fca\u5f66": [
+      "https://www.wikidata.org/wiki/Q1201334"
+    ],
+    "\u95a2\u667a\u4e00": [
+      "https://www.wikidata.org/wiki/Q284401"
+    ],
+    "\u962a\u53e3\u5927\u52a9": [
+      "https://www.wikidata.org/wiki/Q1155626"
+    ],
+    "\u9752\u6728\u5d07": [
+      "https://www.wikidata.org/wiki/Q20038391"
+    ],
+    "\u9752\u7fbd\u525b": [
+      "https://www.wikidata.org/wiki/Q11662691"
+    ],
+    "\u98a8\u9593\u52c7\u5200": [
+      "https://www.wikidata.org/wiki/Q2778788"
+    ],
+    "\u98db\u7530\u5c55\u7537": [
+      "https://www.wikidata.org/wiki/Q1192227"
+    ],
+    "\u98ef\u585a\u662d\u4e09": [
+      "https://www.wikidata.org/wiki/Q2423016"
+    ],
+    "\u9ad8\u53e3\u5e78\u5b50": [
+      "https://www.wikidata.org/wiki/Q8060722"
+    ],
+    "\u9ad8\u585a\u6b63\u4e5f": [
+      "https://www.wikidata.org/wiki/Q1021889"
+    ],
+    "\u9ad8\u6728\u6e09": [
+      "https://www.wikidata.org/wiki/Q945665"
+    ],
+    "\u9ad8\u6a4b\u5e83\u6a39": [
+      "https://www.wikidata.org/wiki/Q933509"
+    ],
+    "\u9ad8\u6a4b\u7406\u6075\u5b50": [
+      "https://www.wikidata.org/wiki/Q17013206"
+    ],
+    "\u9ad8\u968e\u4fca\u55e3": [
+      "https://www.wikidata.org/wiki/Q11673204"
+    ],
+    "\u9b3c\u982d\u5178\u5b50": [
+      "https://www.wikidata.org/wiki/Q11673548"
+    ],
+    "\u9ce5\u6d77\u52dd\u7f8e": [
+      "https://www.wikidata.org/wiki/Q5358535"
+    ],
+    "\u9d8f\u5185\u4e00\u4e5f": [
+      "https://www.wikidata.org/wiki/Q11675817"
+    ],
+    "\u9db4\u3072\u308d\u307f": [
+      "https://www.wikidata.org/wiki/Q2311628"
+    ],
+    "\uff34\uff21\uff32\uff21\uff2b\uff2f": [
+      "https://www.mau2.com/voice/2ea657"
+    ]
+  },
+  "unverified_additional_cast": [
+    "\u6e21\u8fba\u572d\u4e4b\u4ecb"
+  ]
+}

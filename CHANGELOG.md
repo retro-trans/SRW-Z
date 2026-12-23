@@ -1,3 +1,10 @@
+## 0.9.96 (2026-12-23) - Voice actor credits
+
+- Audited all 411 character encyclopedia entries in each edition against their Japanese cast names. Corrected 34 entries in Original and 33 in The Best, including Romi Park (Loran Cehack and Laura Rolla), Houko Kuwashima, Masakazu Morita, Issei Futamata, and Takuma Terashima.
+- Corrected Original's swapped actor credits for Lowen General and Schlan Opel. Both editions now credit Isshin Chiba and Yoshiro Matsumoto respectively.
+- Updated 26 rows in the ending credit roll, including additional cast members. One additional cast name retains its credited Japanese spelling pending verification of its reading.
+- Retained the previous Scenario Chart repair, Library retranslation, name consistency and other cumulative fixes. The title screen identifies v0.9.96.
+
 ## 0.9.95 (2026-12-21) - Scenario Chart crash fix
 
 - Repaired the Scenario Chart crash in both editions by restoring three missing archive records. The chart artwork and other required data are back, including the corrected English recap names.

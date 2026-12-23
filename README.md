@@ -14,11 +14,11 @@ proofreading or playtesting — please join my Discord:
 
 ## Play it
 
-The latest release is **[v0.9.95](https://github.com/retro-trans/SRW-Z/releases/tag/v0.9.95)**,
-with separate full and published-v0.9.94 upgrade patches for the original
+The latest release is **[v0.9.96](https://github.com/retro-trans/SRW-Z/releases/tag/v0.9.96)**,
+with separate full and published-v0.9.95 upgrade patches for the original
 Japanese edition (**SLPS-25887**) and **The Best edition (SLPS-73270)**.
-It restores the missing Scenario Chart archive records for both editions.
-Fresh in-game testing of the repair is pending.
+It corrects voice actor credits across both character encyclopedias and the ending roll.
+Fresh in-game testing of the corrected credits and Scenario Chart remains pending.
 
 ### Apply
 
@@ -26,23 +26,23 @@ Open [Retro-trans](https://github.com/retro-trans/retro-trans-tools), choose **A
 
 | Platform | Edition or DLC | Required input | Patch |
 | --- | --- | --- | --- |
-| PS2 | Original (SLPS-25887) | Japanese ISO/BIN | SRWZ-English-v0.9.95.xdelta |
-| PS2 | The Best (SLPS-73270) | Japanese ISO/BIN | SRWZ-English-Best-v0.9.95.xdelta |
-| PS2 | Original (SLPS-25887) | Exact published English v0.9.94 ISO/BIN | SRWZ-English-v0.9.94-to-v0.9.95.xdelta |
-| PS2 | The Best (SLPS-73270) | Exact published English v0.9.94 ISO/BIN | SRWZ-English-Best-v0.9.94-to-v0.9.95.xdelta |
+| PS2 | Original (SLPS-25887) | Japanese ISO/BIN | SRWZ-English-v0.9.96.xdelta |
+| PS2 | The Best (SLPS-73270) | Japanese ISO/BIN | SRWZ-English-Best-v0.9.96.xdelta |
+| PS2 | Original (SLPS-25887) | Exact published English v0.9.95 ISO/BIN | SRWZ-English-v0.9.95-to-v0.9.96.xdelta |
+| PS2 | The Best (SLPS-73270) | Exact published English v0.9.95 ISO/BIN | SRWZ-English-Best-v0.9.95-to-v0.9.96.xdelta |
 
-Retro-trans Automatic accepts compatible CHDs and verifies the extracted disc before patching. For manual patching, first extract the CHD to an ISO/BIN. Use the matching edition and the exact published version for upgrades. The full and upgrade patches produce identical outputs for each edition. Source and target checksums are recorded in README-v0.9.95.txt and BUILD-MANIFEST.json.
+Retro-trans Automatic accepts compatible CHDs and verifies the extracted disc before patching. For manual patching, first extract the CHD to ISO/BIN. Use the matching edition and exact published version for upgrades. The full and upgrade patches produce identical English images for each edition. Source and output checksums are recorded in README-v0.9.96.txt and BUILD-MANIFEST.json.
 
-    xdelta3 -d -s "Super Robot Taisen Z (Japan).iso" SRWZ-English-v0.9.95.xdelta "SRW Z English Original v0.9.95.iso"
+    xdelta3 -d -s "Super Robot Taisen Z (Japan).iso" SRWZ-English-v0.9.96.xdelta "SRW Z English Original v0.9.96.iso"
 
-**Boot the new image fresh and load an in-game memory-card save.** Old emulator save states can retain data from the previous build.
+**Boot the new image fresh and load an in-game memory-card save.** Older emulator save states can retain data from a previous build.
 
 ### Sharper UI art (optional)
 
 English interface artwork and the SRW title logo are included in the patches.
 The optional `SRWZ-texture-pack.zip` provides sharper PCSX2 intermission artwork
 for the original edition. It is unchanged from v0.9.83 and has not been
-revalidated against v0.9.95's native artwork; Best support remains unverified.
+revalidated against v0.9.96's native artwork; Best support remains unverified.
 
 For the original edition, copy its `textures` folder into your PCSX2 user
 directory, giving `textures/SLPS-25887/replacements/*.png`, then enable
